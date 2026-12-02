@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:20:04.755475+00:00",
+  "updatedAt": "2026-12-02T11:26:41.378481+00:00",
   "quotes": {
     "FXAIX": {
       "price": 267.29998779296875,
@@ -8,33 +8,33 @@
       "source": "Yahoo Finance via yfinance"
     },
     "AVGO": {
-      "price": 324.2200012207031,
-      "previousClose": 312.3399963378906,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 342.3500061035156,
+      "previousClose": 324.29998779296875,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "BABA": {
-      "price": 87.98999786376953,
-      "previousClose": 89.68000030517578,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 88.54000091552734,
+      "previousClose": 88.02999877929688,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "CLSK": {
-      "price": 5.085000038146973,
-      "previousClose": 5.150000095367432,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 5.385000228881836,
+      "previousClose": 5.099999904632568,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "CRWV": {
-      "price": 48.025001525878906,
-      "previousClose": 44.150001525878906,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 51.040000915527344,
+      "previousClose": 47.959999084472656,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "EBAY": {
-      "price": 109.38999938964844,
-      "previousClose": 113.33000183105469,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 108.9800033569336,
+      "previousClose": 109.38999938964844,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "FSELX": {
@@ -50,129 +50,129 @@
       "source": "Yahoo Finance via yfinance"
     },
     "GCT": {
-      "price": 67.260498046875,
-      "previousClose": 66.29000091552734,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 69.51000213623047,
+      "previousClose": 67.3499984741211,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "GME": {
-      "price": 25.549999237060547,
-      "previousClose": 26.34000015258789,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 25.610000610351562,
+      "previousClose": 25.56999969482422,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "MARA": {
-      "price": 5.760000228881836,
-      "previousClose": 5.590000152587891,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 6.150000095367432,
+      "previousClose": 5.769999980926514,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "META": {
-      "price": 632.5399780273438,
-      "previousClose": 628.9600219726562,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 648.0599975585938,
+      "previousClose": 633.469970703125,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "MRVL": {
-      "price": 144.89999389648438,
-      "previousClose": 140.5399932861328,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 153.8300018310547,
+      "previousClose": 144.92999267578125,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "MSFT": {
-      "price": 486.1099853515625,
-      "previousClose": 492.8500061035156,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 475.5799865722656,
+      "previousClose": 487.20001220703125,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "MU": {
-      "price": 690.5800170898438,
-      "previousClose": 646.9500122070312,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 732.0,
+      "previousClose": 690.4600219726562,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "NBIS": {
-      "price": 95.2300033569336,
-      "previousClose": 89.45999908447266,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 103.5999984741211,
+      "previousClose": 95.33000183105469,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "NVDA": {
-      "price": 152.3699951171875,
-      "previousClose": 150.49000549316406,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 156.63499450683594,
+      "previousClose": 152.5500030517578,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "ONDS": {
-      "price": 4.065000057220459,
-      "previousClose": 4.099999904632568,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 4.309999942779541,
+      "previousClose": 4.079999923706055,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "PLNT": {
-      "price": 58.20000076293945,
-      "previousClose": 58.47999954223633,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 57.029998779296875,
+      "previousClose": 58.189998626708984,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "RBRK": {
-      "price": 116.88999938964844,
-      "previousClose": 112.88999938964844,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 100.8499984741211,
+      "previousClose": 116.7300033569336,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "RIG": {
-      "price": 5.110000133514404,
-      "previousClose": 5.179999828338623,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 5.215000152587891,
+      "previousClose": 5.079999923706055,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "RIOT": {
-      "price": 18.799999237060547,
-      "previousClose": 17.649999618530273,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 19.8799991607666,
+      "previousClose": 18.829999923706055,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "SOUN": {
-      "price": 2.819999933242798,
-      "previousClose": 2.7799999713897705,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 3.055000066757202,
+      "previousClose": 2.8299999237060547,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "SPIR": {
-      "price": 8.550000190734863,
-      "previousClose": 7.800000190734863,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 8.789999961853027,
+      "previousClose": 8.5600004196167,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "TTWO": {
-      "price": 237.67999267578125,
-      "previousClose": 230.22000122070312,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 240.69000244140625,
+      "previousClose": 237.61000061035156,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "VIST": {
-      "price": 51.900001525878906,
-      "previousClose": 51.75,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 52.849998474121094,
+      "previousClose": 51.93000030517578,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "VRT": {
-      "price": 187.52499389648438,
-      "previousClose": 178.7100067138672,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 202.7899932861328,
+      "previousClose": 187.74000549316406,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "WULF": {
-      "price": 11.904999732971191,
-      "previousClose": 10.770000457763672,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 12.739999771118164,
+      "previousClose": 11.90999984741211,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "YEXT": {
-      "price": 7.650000095367432,
-      "previousClose": 7.690000057220459,
-      "asOf": "2026-11-30T15:45:00-05:00",
+      "price": 7.755000114440918,
+      "previousClose": 7.659999847412109,
+      "asOf": "2026-12-01T15:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     }
   },
