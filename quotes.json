@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T23:50:14.439159+00:00",
+  "updatedAt": "2026-12-25T19:06:53.855435+00:00",
   "quotes": {
     "FXAIX": {
-      "price": 256.1700134277344,
-      "previousClose": 254.07000732421875,
-      "asOf": "2026-12-23T09:30:00-05:00",
+      "price": 258.010009765625,
+      "previousClose": 256.1700134277344,
+      "asOf": "2026-12-24T09:30:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "AVGO": {
@@ -38,15 +38,15 @@
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "FSELX": {
-      "price": 41.54999923706055,
-      "previousClose": 40.70000076293945,
-      "asOf": "2026-12-23T09:30:00-05:00",
+      "price": 41.27000045776367,
+      "previousClose": 41.54999923706055,
+      "asOf": "2026-12-24T09:30:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "FSKAX": {
-      "price": 201.63999938964844,
-      "previousClose": 199.9600067138672,
-      "asOf": "2026-12-23T09:30:00-05:00",
+      "price": 203.0500030517578,
+      "previousClose": 201.63999938964844,
+      "asOf": "2026-12-24T09:30:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "GCT": {
