@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:06:53.855435+00:00",
+  "updatedAt": "2026-12-25T23:37:04.654631+00:00",
   "quotes": {
     "FXAIX": {
       "price": 258.010009765625,
@@ -146,7 +146,7 @@
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
     },
     "TTWO": {
-      "price": 211.3699951171875,
+      "price": 211.47000122070312,
       "previousClose": 211.3000030517578,
       "asOf": "2026-12-24T12:45:00-05:00",
       "source": "Yahoo Finance via yfinance \u00b7 15-minute bars"
